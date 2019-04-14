@@ -3,6 +3,7 @@ Welcome to the experiments-with-javascript wiki!
 
 ***
 
+<pre><code>
 1) Consider the snippet 
 
 "use strict"
@@ -25,7 +26,27 @@ var obj1 = {};
 BluePrint.call(obj1,'bla',420);
 var obj2 = {};
 BluePrint.apply(obj2, ['bla',464]);
+</code></pre>
 
 ***
 
 2) You cant delete a variable in strict mode
+
+***
+3) One way of simulating private variables in Js is by using *Closures*
+
+e.g : consider the case: 
+
+<pre><code>
+{
+     function BluePrint(pub,pri) {
+           this.pub = pub;
+           this.getPrivate = function(){
+                 return pri;
+           }
+     }
+     var obj = new BluePrint('public var','private var');
+     obj.pri = 'Amo';
+}
+</code></pre>
+
