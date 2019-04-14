@@ -43,6 +43,7 @@ e.g : consider the case:
            this.pub = pub;
            this.getPrivate = function(){
                  return pri;
+                // don't return this.pri;
            }
      }
      var obj = new BluePrint('public var','private var');
