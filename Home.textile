@@ -46,7 +46,8 @@ e.g : consider the case:
            }
      }
      var obj = new BluePrint('public var','private var');
-     obj.pri = 'Amo';
+     console.log(obj.getPrivate());
+     // pri can only be accessed using getPrivate() ; 
 }
 </code></pre>
 
