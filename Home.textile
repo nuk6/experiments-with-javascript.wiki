@@ -1,0 +1,21 @@
+Welcome to the experiments-with-javascript wiki!
+**Important things to know (about ES6):**
+
+***
+
+1) Consider the snippet 
+
+"use strict"
+function BluePrint(param1 , param2){
+    this.param1 = param1;
+    this.param2 = param2;
+}
+
+var obj = BluePrint('bla','blaa'); 
+
+// would throw an error 
+// because if you use "use strict", then inside a function this(as usually set to window) sets to undefined.
+
+***
+
+2) You cant delete a variable in strict mode
