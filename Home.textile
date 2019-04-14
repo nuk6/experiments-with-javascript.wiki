@@ -15,6 +15,16 @@ var obj = BluePrint('bla','blaa');
 
 //would throw an error 
 //because if you use "use strict", then inside a function this(as usually set to window) sets to undefined.
+//Do rather
+
+var obj = new BluePrint('bla',420);
+
+//Or
+
+var obj1 = {};
+BluePrint.call(obj1,'bla',420);
+var obj2 = {};
+BluePrint.apply(obj2, ['bla',464]);
 
 ***
 
